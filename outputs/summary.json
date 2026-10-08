@@ -1,0 +1,447 @@
+{
+  "ham": {
+    "satir": 26631,
+    "sutun": 90,
+    "bos_sutun": 13
+  },
+  "fiyat": {
+    "eksik": 2688,
+    "eksik_yuzde": 10.1,
+    "teklifte_tl_yuzde": 98.0,
+    "teklifte_dolar": 0
+  },
+  "kaynak": {
+    "city scrape": {
+      "ilan": 15395,
+      "fiyat_eksik": 0.5,
+      "yatak_eksik": 1.4,
+      "banyo_eksik": 6.2
+    },
+    "previous scrape": {
+      "ilan": 11236,
+      "fiyat_eksik": 23.2,
+      "yatak_eksik": 100.0,
+      "banyo_eksik": 100.0
+    }
+  },
+  "min_gece": {
+    "1": 32.8,
+    "2_27": 26.4,
+    "28_99": 0.9,
+    "100_ustu": 40.0,
+    "tam_100": 9776
+  },
+  "iki_pazar": {
+    "kisa_ilan": 15226,
+    "uzun_ilan": 8717,
+    "kisa_medyan": 4302.0,
+    "uzun_medyan": 670.0,
+    "hepsi_medyan": 2853.0,
+    "ev_kisa_medyan": 4715.0,
+    "ev_uzun_medyan": 868.0
+  },
+  "izin": {
+    "34-… biçiminde numara": {
+      "ilan": 9642,
+      "yuz_gece_yuzde": 2.1
+    },
+    "boş": {
+      "ilan": 10293,
+      "yuz_gece_yuzde": 98.9
+    },
+    "diğer": {
+      "ilan": 4330,
+      "yuz_gece_yuzde": 3.7
+    },
+    "konut dışı (otel vb.)": {
+      "ilan": 2082,
+      "yuz_gece_yuzde": 1.3
+    },
+    "muaf": {
+      "ilan": 284,
+      "yuz_gece_yuzde": 25.7
+    }
+  },
+  "izin_yer_tutucu": 149,
+  "banyo": {
+    "sayisal_eksik_yuzde": 45.8,
+    "metinden_sonra_eksik_yuzde": 0.5,
+    "metin_cesidi": 58
+  },
+  "olanak": {
+    "farkli": 4372,
+    "medyan": 29.0
+  },
+  "mulk": {
+    "farkli_tip": 90,
+    "gruplar": {
+      "daire": 17328,
+      "otel/pansiyon": 5410,
+      "müstakil ev/villa": 2129,
+      "rezidans": 1210,
+      "diğer": 554
+    }
+  },
+  "konum_yazimi": 6,
+  "adimlar": [
+    {
+      "adim": "Ham veri",
+      "ilan": 26631
+    },
+    {
+      "adim": "Fiyatı olmayanlar çıkarıldı",
+      "ilan": 23943
+    },
+    {
+      "adim": "Uzun konaklama teklifleri (28+ gece) ayrıldı",
+      "ilan": 15226
+    },
+    {
+      "adim": "Aynı ev sahibinin birebir aynı ilanları teke indirildi",
+      "ilan": 14923
+    },
+    {
+      "adim": "Fiyatın en uç %1'i çıkarıldı",
+      "ilan": 14774
+    }
+  ],
+  "fiyat_sinir": {
+    "alt": 1137.0,
+    "ust": 40000.0,
+    "ham_maks": 1706000.0
+  },
+  "kirpilan": {
+    "bedrooms": 9,
+    "beds": 70,
+    "banyo": 7
+  },
+  "ozet": {
+    "ilan": 14774,
+    "medyan": 4299.594999999999,
+    "q1": 2851.6325,
+    "q3": 6499.0,
+    "ev_sahibi": 3387
+  },
+  "oda": [
+    {
+      "ad": "Evin tamamı",
+      "ilan": 10759,
+      "medyan": 4688.0
+    },
+    {
+      "ad": "Özel oda",
+      "ilan": 3644,
+      "medyan": 3007.0
+    },
+    {
+      "ad": "Otel odası",
+      "ilan": 269,
+      "medyan": 5699.0
+    },
+    {
+      "ad": "Paylaşımlı oda",
+      "ilan": 102,
+      "medyan": 2729.0
+    }
+  ],
+  "ilce": [
+    {
+      "ad": "Adalar",
+      "ilan": 150,
+      "medyan": 8050.0,
+      "kisi": 2.0,
+      "kisi_basi": 2902.0
+    },
+    {
+      "ad": "Şile",
+      "ilan": 270,
+      "medyan": 6013.0,
+      "kisi": 3.0,
+      "kisi_basi": 1997.0
+    },
+    {
+      "ad": "Kağıthane",
+      "ilan": 106,
+      "medyan": 5554.0,
+      "kisi": 4.0,
+      "kisi_basi": 1438.0
+    },
+    {
+      "ad": "Şişli",
+      "ilan": 1795,
+      "medyan": 5400.0,
+      "kisi": 4.0,
+      "kisi_basi": 1390.0
+    },
+    {
+      "ad": "Bağcılar",
+      "ilan": 211,
+      "medyan": 5273.0,
+      "kisi": 3.0,
+      "kisi_basi": 1496.0
+    },
+    {
+      "ad": "Üsküdar",
+      "ilan": 176,
+      "medyan": 4955.0,
+      "kisi": 4.0,
+      "kisi_basi": 1639.0
+    },
+    {
+      "ad": "Ataşehir",
+      "ilan": 153,
+      "medyan": 4850.0,
+      "kisi": 3.0,
+      "kisi_basi": 1694.0
+    },
+    {
+      "ad": "Beşiktaş",
+      "ilan": 745,
+      "medyan": 4371.0,
+      "kisi": 3.0,
+      "kisi_basi": 1568.0
+    },
+    {
+      "ad": "Beyoğlu",
+      "ilan": 5329,
+      "medyan": 4356.0,
+      "kisi": 3.0,
+      "kisi_basi": 1237.0
+    },
+    {
+      "ad": "Ümraniye",
+      "ilan": 107,
+      "medyan": 4165.0,
+      "kisi": 3.0,
+      "kisi_basi": 1522.0
+    },
+    {
+      "ad": "Bakırköy",
+      "ilan": 153,
+      "medyan": 3990.0,
+      "kisi": 3.0,
+      "kisi_basi": 1348.0
+    },
+    {
+      "ad": "Kadıköy",
+      "ilan": 921,
+      "medyan": 3876.0,
+      "kisi": 2.0,
+      "kisi_basi": 1405.0
+    },
+    {
+      "ad": "Maltepe",
+      "ilan": 108,
+      "medyan": 3643.0,
+      "kisi": 3.0,
+      "kisi_basi": 1350.0
+    },
+    {
+      "ad": "Bahçelievler",
+      "ilan": 379,
+      "medyan": 3616.0,
+      "kisi": 3.0,
+      "kisi_basi": 1047.0
+    },
+    {
+      "ad": "Fatih",
+      "ilan": 2637,
+      "medyan": 3469.0,
+      "kisi": 3.0,
+      "kisi_basi": 1140.0
+    },
+    {
+      "ad": "Esenyurt",
+      "ilan": 292,
+      "medyan": 3321.0,
+      "kisi": 4.0,
+      "kisi_basi": 945.0
+    },
+    {
+      "ad": "Arnavutköy",
+      "ilan": 202,
+      "medyan": 3304.0,
+      "kisi": 2.0,
+      "kisi_basi": 1398.0
+    },
+    {
+      "ad": "Pendik",
+      "ilan": 158,
+      "medyan": 3240.0,
+      "kisi": 3.0,
+      "kisi_basi": 1166.0
+    },
+    {
+      "ad": "Avcılar",
+      "ilan": 101,
+      "medyan": 3008.0,
+      "kisi": 2.0,
+      "kisi_basi": 1100.0
+    }
+  ],
+  "ilce_pay": {
+    "ilk3": 66.1,
+    "ilk3_ad": [
+      "Beyoğlu",
+      "Fatih",
+      "Şişli"
+    ]
+  },
+  "kapasite": [
+    {
+      "kisi": 1,
+      "ilan": 269,
+      "medyan": 1865.0
+    },
+    {
+      "kisi": 2,
+      "ilan": 5088,
+      "medyan": 2921.0
+    },
+    {
+      "kisi": 3,
+      "ilan": 2801,
+      "medyan": 3836.0
+    },
+    {
+      "kisi": 4,
+      "ilan": 2869,
+      "medyan": 4580.0
+    },
+    {
+      "kisi": 5,
+      "ilan": 1192,
+      "medyan": 5845.0
+    },
+    {
+      "kisi": 6,
+      "ilan": 1217,
+      "medyan": 7006.0
+    },
+    {
+      "kisi": 7,
+      "ilan": 408,
+      "medyan": 7706.0
+    },
+    {
+      "kisi": 8,
+      "ilan": 930,
+      "medyan": 10562.0
+    }
+  ],
+  "ev_sahibi": {
+    "tek_ilanli_yuzde": 39.9,
+    "on_ustu_ilan_payi": 43.8,
+    "en_buyuk": 325
+  },
+  "model": {
+    "taban": {
+      "r2": 0.097,
+      "medyan_hata": 35.276,
+      "yuzde25_icinde": 37.228
+    },
+    "dogrusal": {
+      "r2": 0.495,
+      "medyan_hata": 26.076,
+      "yuzde25_icinde": 48.044
+    },
+    "agac": {
+      "r2": 0.64,
+      "medyan_hata": 21.593,
+      "yuzde25_icinde": 56.153
+    },
+    "agac_rastgele": {
+      "r2": 0.759,
+      "medyan_hata": 16.115,
+      "yuzde25_icinde": 67.497
+    }
+  },
+  "dilim": [
+    {
+      "ad": "en ucuz %20",
+      "sapma": 29.3,
+      "mutlak": 29.4
+    },
+    {
+      "ad": "2",
+      "sapma": 9.1,
+      "mutlak": 17.1
+    },
+    {
+      "ad": "3",
+      "sapma": 5.2,
+      "mutlak": 19.7
+    },
+    {
+      "ad": "4",
+      "sapma": -5.6,
+      "mutlak": 18.1
+    },
+    {
+      "ad": "en pahalı %20",
+      "sapma": -23.0,
+      "mutlak": 27.8
+    }
+  ],
+  "onem": [
+    {
+      "ad": "Büyüklük",
+      "dusus": 0.568
+    },
+    {
+      "ad": "Konum",
+      "dusus": 0.162
+    },
+    {
+      "ad": "Olanaklar",
+      "dusus": 0.15
+    },
+    {
+      "ad": "Yorumlar",
+      "dusus": 0.081
+    },
+    {
+      "ad": "Konaklama tipi",
+      "dusus": 0.029
+    },
+    {
+      "ad": "Ev sahibi",
+      "dusus": 0.025
+    },
+    {
+      "ad": "Teklifin koşulları",
+      "dusus": 0.023
+    }
+  ],
+  "uzaklik": [
+    {
+      "ad": "0–2",
+      "ilan": 3391,
+      "medyan": 3957.0
+    },
+    {
+      "ad": "2–5",
+      "ilan": 1646,
+      "medyan": 3710.0
+    },
+    {
+      "ad": "5–10",
+      "ilan": 894,
+      "medyan": 4424.0
+    },
+    {
+      "ad": "10–20",
+      "ilan": 677,
+      "medyan": 3996.0
+    },
+    {
+      "ad": "20+",
+      "ilan": 552,
+      "medyan": 3774.0
+    }
+  ],
+  "veri": {
+    "tarama": "2026-06-30",
+    "kaynak": "Inside Airbnb"
+  }
+}
