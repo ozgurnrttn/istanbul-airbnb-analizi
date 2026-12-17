@@ -6,6 +6,17 @@ görülmemiş ev sahipleriyle sınamak.
 
 **Rapor:** https://ozgurnurettinozturk.com/istanbul-airbnb-analizi
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | İstanbul'daki Airbnb ilanlarında gecelik fiyatın neye göre belirlendiğini anlamak ve yeni bir ilanın fiyatını tahmin etmek. |
+| **Yaklaşım** | 26.631 ilanın 90 sütunluk ham verisini temizledim, fiyat sütununun nasıl hesaplandığını kontrol ettim ve modeli hiç görmediği ev sahiplerinin ilanlarıyla sınayarak bir fiyat tahmin modeli kurdum. |
+| **Bulgu** | Fiyat sütunu iki ayrı pazarı aynı adla tutuyor: ilanların %40'ı en az 100 gece istiyor ve bu ilanlarda fiyat aylık kiranın günlüğü. Bu ayrım yapılmadan her ortalama yanlış çıkıyor. Ayrımdan sonra modelin medyan hatası, görmediği ev sahiplerinde %22. |
+| **Önerilen aksiyon** | Fiyat analizlerinde kısa ve uzun konaklama ilanlarını baştan ayırmak; modeli rastgele satırlarla değil ev sahibine göre ayrılmış veriyle doğrulamak, çünkü rastgele bölme hatayı %16 gösterip olduğundan iyimser kalıyor. |
+<!-- /ozet -->
+
 ## Öne çıkanlar
 
 - **Veride iki ayrı pazar var.** İlanların %40'ı en az 100 gece koşulu koymuş. Bu ilanlarda fiyat,
